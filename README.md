@@ -1,11 +1,9 @@
-# Xuper TV 6.5.7 · Android
+# Alex TV · 4.35.1 para Android y Android TV
 
-[Descargar APK para Android](https://raw.githubusercontent.com/daysite/apkprueba/main/Xuper-TV-6.5.7.apk)
+[Descargar APK de prueba](https://raw.githubusercontent.com/daysite/apkprueba/main/Alex-TV-4.35.1.apk) · [Código recuperado y recursos](https://raw.githubusercontent.com/daysite/apkprueba/main/Alex-TV-Codigo.zip)
 
-Archivo original extraído de Xuper_TV.rar sin recompilar. Paquete com.msandroid.mobile. Incluye bibliotecas ARM de 32 y 64 bits. El manifiesto indica Android 4.4 como mínimo.
+Edición visual no oficial de Xuper TV NF basada en base.apk, con la A azul, fondo de bienvenida, banner y textos de Alex TV. El paquete com.android.mgstxNF es distinto al de la versión móvil 6.5.7. Conserva las funciones originales de cuenta y pago, y algunas menciones al servicio de origen.
 
-La verificación estática comprobó el contenedor, los tres DEX y las firmas v1, v2 y v3 con apksigner. Hay advertencias sobre metadatos META-INF en la firma JAR. La firma no acredita por sí sola el origen ni la seguridad de la aplicación. Queda pendiente probar instalación, inicio y reproducción en Android.
+**Estado de prueba.** La APK lleva una firma distinta de la del proveedor. Se verificaron la estructura, la alineación y las firmas Android v1, v2 y v3. La aplicación incluye una comprobación interna independiente. Siete recursos difieren del índice original, por lo que puede rechazar el inicio. No se ha probado en un dispositivo ni se ha validado el inicio de sesión o la reproducción.
 
-## Alex TV 6.5.7
-
-[Descargar Alex TV](https://raw.githubusercontent.com/daysite/apkprueba/main/Alex-TV-6.5.7.apk). Edición personalizada de Xuper TV con firma distinta. Conserva el inicio de sesión original. No se ha probado en Android.
+El ZIP incluye Java reconstruido, Smali, el manifiesto, recursos y un informe de correcciones. Consulta LEEME.md y revision.tsv dentro del archivo. La APK conserva los tres DEX originales. No se compiló desde el Java recuperado.
